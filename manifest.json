@@ -2,15 +2,15 @@
     "schema":  2,
     "product":  "anqila-y3-204521",
     "channel":  "stable",
-    "version":  "1.0.137",
+    "version":  "1.0.138",
     "update_protocol":  2,
     "legacy_upgrade_version":  "2.0.0.0",
-    "published_utc":  "2026-12-04T09:25:28.3713481Z",
-    "release_notes":  "适配 2026-12-04 地图脚本修订：数值与上限全部不变（难度维持 58），伤害统计面板恢复显示。功能与操作方式不变。",
-    "url":  "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.137/AnqilaTool.exe",
-    "size":  15931856,
-    "sha256":  "7BC2C27F1DEE3C83EC71E16ED47A451ADBE99DBDBDC8E010368F30AAED0B0A92",
-    "core_sha256":  "58D3F1921B483EFCB3866266DD5F60F99C7F2E25316CF604FD4B6CD4ACAE0091",
+    "published_utc":  "2026-12-04T09:53:11.1491316Z",
+    "release_notes":  "适配 2026-12-04 第二次地图修订：数值与上限全部不变（难度维持 58），地图名册类数据调整，工具不读取这部分。功能与操作方式不变。",
+    "url":  "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.138/AnqilaTool.exe",
+    "size":  15931504,
+    "sha256":  "4672642DB806ACE05525B157AFC5F3DFE4B0F818E3EA66C37C63D18282BC2A15",
+    "core_sha256":  "8F1C42D284840AD75F252522CFB3DBF493C1671158215CA32DBD1612FA9BC227",
     "signer_thumbprint":  "29E0303DD8CD3666627855240AAFA0374C1A046F",
     "auth_endpoints":  [
                            "https://anqila.xyz",
@@ -19,7 +19,7 @@
                            "https://anqila-license.adrianchirs8.workers.dev",
                            "https://uhacgqiogygfsksigeal.supabase.co/functions/v1/anqila-license"
                        ],
-    "github_asset_url":  "https://api.github.com/repos/HUAXIANs/anqila-tool/releases/assets/831407967",
+    "github_asset_url":  "https://api.github.com/repos/HUAXIANs/anqila-tool/releases/assets/831508441",
     "package":  "single-file Authenticode-signed launcher; updater verifies size, SHA-256 and signer; China direct mirror (ghproxy + GitHub)",
     "edge_ips":  [
                      "104.21.84.184",
@@ -32,8 +32,8 @@
                      "104.24.0.1"
                  ],
     "mirrors":  [
-                    "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.137/AnqilaTool.exe",
-                    "https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.137/AnqilaTool.exe",
+                    "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.138/AnqilaTool.exe",
+                    "https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.138/AnqilaTool.exe",
                     "https://anqila.xyz/updates/AnqilaTool.exe"
                 ],
     "manifest_mirrors":  [
@@ -509,6 +509,11 @@
                                   "version":  "1.0.137",
                                   "published_utc":  "",
                                   "summary":  "适配 2026-12-04 地图脚本修订：数值与上限全部不变（难度维持 58），伤害统计面板恢复显示。功能与操作方式不变。"
+                              },
+                              {
+                                  "version":  "1.0.138",
+                                  "published_utc":  "",
+                                  "summary":  "适配 2026-12-04 第二次地图修订：数值与上限全部不变（难度维持 58），地图名册类数据调整，工具不读取这部分。功能与操作方式不变。"
                               }
                           ],
     "release_archive_note":  "历史版本简要已归档到发行页。"
