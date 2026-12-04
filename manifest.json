@@ -2,15 +2,15 @@
     "schema":  2,
     "product":  "anqila-y3-204521",
     "channel":  "stable",
-    "version":  "1.0.136",
+    "version":  "1.0.137",
     "update_protocol":  2,
     "legacy_upgrade_version":  "2.0.0.0",
-    "published_utc":  "2026-12-03T08:44:32.5314893Z",
-    "release_notes":  "适配 2026-12-03 地图更新：开放难度上限升到 58、商城扩充至 327、商店与邮件同步扩充。地图新增卡包玩法，本版暂未提供卡包编辑入口。",
-    "url":  "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.136/AnqilaTool.exe",
-    "size":  15930816,
-    "sha256":  "E99C1427021C960D6506FF731FDCB56FCCB8D4528D5B9E04210F13812A259756",
-    "core_sha256":  "BA90F2C745CF36BF6632B426351D6DD3B060E7B94BD68377D567AB07B111AC13",
+    "published_utc":  "2026-12-04T09:25:28.3713481Z",
+    "release_notes":  "适配 2026-12-04 地图脚本修订：数值与上限全部不变（难度维持 58），伤害统计面板恢复显示。功能与操作方式不变。",
+    "url":  "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.137/AnqilaTool.exe",
+    "size":  15931856,
+    "sha256":  "7BC2C27F1DEE3C83EC71E16ED47A451ADBE99DBDBDC8E010368F30AAED0B0A92",
+    "core_sha256":  "58D3F1921B483EFCB3866266DD5F60F99C7F2E25316CF604FD4B6CD4ACAE0091",
     "signer_thumbprint":  "29E0303DD8CD3666627855240AAFA0374C1A046F",
     "auth_endpoints":  [
                            "https://anqila.xyz",
@@ -19,7 +19,7 @@
                            "https://anqila-license.adrianchirs8.workers.dev",
                            "https://uhacgqiogygfsksigeal.supabase.co/functions/v1/anqila-license"
                        ],
-    "github_asset_url":  "https://api.github.com/repos/HUAXIANs/anqila-tool/releases/assets/826326854",
+    "github_asset_url":  "https://api.github.com/repos/HUAXIANs/anqila-tool/releases/assets/831407967",
     "package":  "single-file Authenticode-signed launcher; updater verifies size, SHA-256 and signer; China direct mirror (ghproxy + GitHub)",
     "edge_ips":  [
                      "104.21.84.184",
@@ -32,8 +32,8 @@
                      "104.24.0.1"
                  ],
     "mirrors":  [
-                    "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.136/AnqilaTool.exe",
-                    "https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.136/AnqilaTool.exe",
+                    "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.137/AnqilaTool.exe",
+                    "https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.137/AnqilaTool.exe",
                     "https://anqila.xyz/updates/AnqilaTool.exe"
                 ],
     "manifest_mirrors":  [
@@ -504,6 +504,11 @@
                                   "version":  "1.0.136",
                                   "published_utc":  "",
                                   "summary":  "适配 2026-12-03 地图更新：开放难度上限升到 58、商城扩充至 327、商店与邮件同步扩充。地图新增卡包玩法，本版暂未提供卡包编辑入口。"
+                              },
+                              {
+                                  "version":  "1.0.137",
+                                  "published_utc":  "",
+                                  "summary":  "适配 2026-12-04 地图脚本修订：数值与上限全部不变（难度维持 58），伤害统计面板恢复显示。功能与操作方式不变。"
                               }
                           ],
     "release_archive_note":  "历史版本简要已归档到发行页。"
