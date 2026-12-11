@@ -2,15 +2,15 @@
     "schema":  2,
     "product":  "anqila-y3-204521",
     "channel":  "stable",
-    "version":  "1.0.142",
+    "version":  "1.0.143",
     "update_protocol":  2,
     "legacy_upgrade_version":  "2.0.0.0",
-    "published_utc":  "2026-12-10T13:00:26.0001982Z",
-    "release_notes":  "适配 2026-12-10 地图更新：开放难度上限升到 59。其余上限、商城、物品、称号与卡包配置均不变。",
-    "url":  "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.142/AnqilaTool.exe",
-    "size":  15931392,
-    "sha256":  "FE6D23D8D83F399FA9CE31E6DC84F4BE29A98884E486F4271B353A11FA8132F1",
-    "core_sha256":  "92A5708AA46AAF9A7EB0BC49974C41F8F2269064AB9F13FBF699A8EC827EBA7C",
+    "published_utc":  "2026-12-11T10:58:30.0990181Z",
+    "release_notes":  "适配 2026-12-11 地图更新：数值与上限全部不变（难度维持 59），称号与祝福名册、邮件表同步扩充。功能与操作方式不变。",
+    "url":  "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.143/AnqilaTool.exe",
+    "size":  15932416,
+    "sha256":  "C52247C858117556EBD8F7ADEB45CA852D147DF9CAC82F64A8D01D680665FFB4",
+    "core_sha256":  "3C77F49B15FA9835ED6900B5184B8B1E4B3950079F99F0FA1E140A5D5B5E4660",
     "signer_thumbprint":  "29E0303DD8CD3666627855240AAFA0374C1A046F",
     "auth_endpoints":  [
                            "https://anqila.xyz",
@@ -19,7 +19,7 @@
                            "https://anqila-license.adrianchirs8.workers.dev",
                            "https://uhacgqiogygfsksigeal.supabase.co/functions/v1/anqila-license"
                        ],
-    "github_asset_url":  "https://api.github.com/repos/HUAXIANs/anqila-tool/releases/assets/860408869",
+    "github_asset_url":  "https://api.github.com/repos/HUAXIANs/anqila-tool/releases/assets/864967436",
     "package":  "single-file Authenticode-signed launcher; updater verifies size, SHA-256 and signer; China direct mirror (ghproxy + GitHub)",
     "edge_ips":  [
                      "104.21.84.184",
@@ -32,8 +32,8 @@
                      "104.24.0.1"
                  ],
     "mirrors":  [
-                    "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.142/AnqilaTool.exe",
-                    "https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.142/AnqilaTool.exe",
+                    "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.143/AnqilaTool.exe",
+                    "https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.143/AnqilaTool.exe",
                     "https://anqila.xyz/updates/AnqilaTool.exe"
                 ],
     "manifest_mirrors":  [
@@ -534,6 +534,11 @@
                                   "version":  "1.0.142",
                                   "published_utc":  "",
                                   "summary":  "适配 2026-12-10 地图更新：开放难度上限升到 59。其余上限、商城、物品、称号与卡包配置均不变。"
+                              },
+                              {
+                                  "version":  "1.0.143",
+                                  "published_utc":  "",
+                                  "summary":  "适配 2026-12-11 地图更新：数值与上限全部不变（难度维持 59），称号与祝福名册、邮件表同步扩充。功能与操作方式不变。"
                               }
                           ],
     "release_archive_note":  "历史版本简要已归档到发行页。"
