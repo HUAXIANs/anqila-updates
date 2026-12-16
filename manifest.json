@@ -2,15 +2,15 @@
     "schema":  2,
     "product":  "anqila-y3-204521",
     "channel":  "stable",
-    "version":  "1.0.144",
+    "version":  "1.0.145",
     "update_protocol":  2,
     "legacy_upgrade_version":  "2.0.0.0",
-    "published_utc":  "2026-12-12T08:40:38.9669735Z",
-    "release_notes":  "适配 2026-12-12 地图更新：数值与上限全部不变（难度维持 59），触发器零改动。功能与操作方式不变。",
-    "url":  "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.144/AnqilaTool.exe",
-    "size":  15931296,
-    "sha256":  "C8C9D0AE59976E3CAA792D5065743BA4B7EA4368B195C8A99C361CB97CDCC36E",
-    "core_sha256":  "7E068382F26B6454B4334FD56D277C39002E0E5CA1D8605AD01D6BCDA216F745",
+    "published_utc":  "2026-12-16T11:07:30.8569792Z",
+    "release_notes":  "适配 2026-12-16 地图更新：新增无尽模式周结算三个 7 天称号与对应道具，工具称号页和物品页自动识别；物品/称号数据同步更新，数值上限不变。",
+    "url":  "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.145/AnqilaTool.exe",
+    "size":  15932288,
+    "sha256":  "340193CED705E5F8E5EB30B3F4070DE4B89281BF92CC291ED86779CAD5818790",
+    "core_sha256":  "3B9DABE5C9FAC55F4EBC14750C7036CC421EE02F4FB3CCCCE598E354BCF09B2A",
     "signer_thumbprint":  "29E0303DD8CD3666627855240AAFA0374C1A046F",
     "auth_endpoints":  [
                            "https://anqila.xyz",
@@ -19,7 +19,7 @@
                            "https://anqila-license.adrianchirs8.workers.dev",
                            "https://uhacgqiogygfsksigeal.supabase.co/functions/v1/anqila-license"
                        ],
-    "github_asset_url":  "https://api.github.com/repos/HUAXIANs/anqila-tool/releases/assets/869295694",
+    "github_asset_url":  "https://api.github.com/repos/HUAXIANs/anqila-tool/releases/assets/890066715",
     "package":  "single-file Authenticode-signed launcher; updater verifies size, SHA-256 and signer; China direct mirror (ghproxy + GitHub)",
     "edge_ips":  [
                      "104.21.84.184",
@@ -32,8 +32,8 @@
                      "104.24.0.1"
                  ],
     "mirrors":  [
-                    "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.144/AnqilaTool.exe",
-                    "https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.144/AnqilaTool.exe",
+                    "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.145/AnqilaTool.exe",
+                    "https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.145/AnqilaTool.exe",
                     "https://anqila.xyz/updates/AnqilaTool.exe"
                 ],
     "manifest_mirrors":  [
@@ -544,6 +544,11 @@
                                   "version":  "1.0.144",
                                   "published_utc":  "",
                                   "summary":  "适配 2026-12-12 地图更新：数值与上限全部不变（难度维持 59），触发器零改动。功能与操作方式不变。"
+                              },
+                              {
+                                  "version":  "1.0.145",
+                                  "published_utc":  "",
+                                  "summary":  "适配 2026-12-16 地图更新：新增无尽模式周结算三个 7 天称号与对应道具，工具称号页和物品页自动识别；物品/称号数据同步更新，数值上限不变。"
                               }
                           ],
     "release_archive_note":  "历史版本简要已归档到发行页。"
