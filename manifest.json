@@ -2,15 +2,15 @@
     "schema":  2,
     "product":  "anqila-y3-204521",
     "channel":  "stable",
-    "version":  "1.0.148",
+    "version":  "1.0.149",
     "update_protocol":  2,
     "legacy_upgrade_version":  "2.0.0.0",
-    "published_utc":  "2026-12-21T10:29:55.8815061Z",
-    "release_notes":  "适配 2026-12-21 地图更新：考古古物扩至 144 条，新增内容自动纳入；修复本机时间有几十秒偏差时授权失败的问题，其余上限不变。",
-    "url":  "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.148/AnqilaTool.exe",
-    "size":  15932544,
-    "sha256":  "AD6EF80DF5EB88A0070F7959434F279C4E605A767BC50ED39AA39D48266608DA",
-    "core_sha256":  "4721C70CB9DFDC763B0DDCC1AE3F9961B3424793AF80ED909B9D7A50D778F383",
+    "published_utc":  "2026-12-22T21:28:07.1781847Z",
+    "release_notes":  "适配 2026-12-22 地图更新：存档槽与上限全部不变（难度维持 60），仅移除过期公告邮件与少量脚本修正；功能与操作方式不变。",
+    "url":  "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.149/AnqilaTool.exe",
+    "size":  15932624,
+    "sha256":  "9B6CD4846618B6CC96B2A4F8808C59D337F426E2B35C7468915F7B63C5CDB487",
+    "core_sha256":  "CFEBDCE4FCB78E326B735C6D97C65A7CA5ADB455BFC67F52E3108770952E464B",
     "signer_thumbprint":  "29E0303DD8CD3666627855240AAFA0374C1A046F",
     "auth_endpoints":  [
                            "https://anqila.xyz",
@@ -19,7 +19,7 @@
                            "https://anqila-license.adrianchirs8.workers.dev",
                            "https://uhacgqiogygfsksigeal.supabase.co/functions/v1/anqila-license"
                        ],
-    "github_asset_url":  "https://api.github.com/repos/HUAXIANs/anqila-tool/releases/assets/915264676",
+    "github_asset_url":  "https://api.github.com/repos/HUAXIANs/anqila-tool/releases/assets/924025534",
     "package":  "single-file Authenticode-signed launcher; updater verifies size, SHA-256 and signer; China direct mirror (ghproxy + GitHub)",
     "edge_ips":  [
                      "104.21.84.184",
@@ -32,8 +32,8 @@
                      "104.24.0.1"
                  ],
     "mirrors":  [
-                    "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.148/AnqilaTool.exe",
-                    "https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.148/AnqilaTool.exe",
+                    "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.149/AnqilaTool.exe",
+                    "https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.149/AnqilaTool.exe",
                     "https://anqila.xyz/updates/AnqilaTool.exe"
                 ],
     "manifest_mirrors":  [
@@ -564,6 +564,11 @@
                                   "version":  "1.0.148",
                                   "published_utc":  "",
                                   "summary":  "适配 2026-12-21 地图更新：考古古物扩至 144 条，新增内容自动纳入；修复本机时间有几十秒偏差时授权失败的问题，其余上限不变。"
+                              },
+                              {
+                                  "version":  "1.0.149",
+                                  "published_utc":  "",
+                                  "summary":  "适配 2026-12-22 地图更新：存档槽与上限全部不变（难度维持 60），仅移除过期公告邮件与少量脚本修正；功能与操作方式不变。"
                               }
                           ],
     "release_archive_note":  "历史版本简要已归档到发行页。"
