@@ -2,15 +2,15 @@
     "schema":  2,
     "product":  "anqila-y3-204521",
     "channel":  "stable",
-    "version":  "1.0.149",
+    "version":  "1.0.150",
     "update_protocol":  2,
     "legacy_upgrade_version":  "2.0.0.0",
-    "published_utc":  "2026-12-22T21:28:07.1781847Z",
-    "release_notes":  "适配 2026-12-22 地图更新：存档槽与上限全部不变（难度维持 60），仅移除过期公告邮件与少量脚本修正；功能与操作方式不变。",
-    "url":  "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.149/AnqilaTool.exe",
-    "size":  15932624,
-    "sha256":  "9B6CD4846618B6CC96B2A4F8808C59D337F426E2B35C7468915F7B63C5CDB487",
-    "core_sha256":  "CFEBDCE4FCB78E326B735C6D97C65A7CA5ADB455BFC67F52E3108770952E464B",
+    "published_utc":  "2026-12-23T12:39:45.8088884Z",
+    "release_notes":  "适配 2026-12-23 游戏更新：支持新版游戏引擎与平台新安装目录；地图存档槽与全部上限不变，现有读写与批量修改功能保持可用。",
+    "url":  "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.150/AnqilaTool.exe",
+    "size":  15934384,
+    "sha256":  "62E9D1B6D475F591675C6B9CE5E83E857217D7FA55F1DECF51C46F55CB976C95",
+    "core_sha256":  "C8983968ADC6BD0195D4CD3567D3D0D25392A4D55D505C646C48DD2E24E59B35",
     "signer_thumbprint":  "29E0303DD8CD3666627855240AAFA0374C1A046F",
     "auth_endpoints":  [
                            "https://anqila.xyz",
@@ -19,7 +19,7 @@
                            "https://anqila-license.adrianchirs8.workers.dev",
                            "https://uhacgqiogygfsksigeal.supabase.co/functions/v1/anqila-license"
                        ],
-    "github_asset_url":  "https://api.github.com/repos/HUAXIANs/anqila-tool/releases/assets/924025534",
+    "github_asset_url":  "https://api.github.com/repos/HUAXIANs/anqila-tool/releases/assets/927962710",
     "package":  "single-file Authenticode-signed launcher; updater verifies size, SHA-256 and signer; China direct mirror (ghproxy + GitHub)",
     "edge_ips":  [
                      "104.21.84.184",
@@ -32,8 +32,8 @@
                      "104.24.0.1"
                  ],
     "mirrors":  [
-                    "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.149/AnqilaTool.exe",
-                    "https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.149/AnqilaTool.exe",
+                    "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.150/AnqilaTool.exe",
+                    "https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.150/AnqilaTool.exe",
                     "https://anqila.xyz/updates/AnqilaTool.exe"
                 ],
     "manifest_mirrors":  [
@@ -569,6 +569,11 @@
                                   "version":  "1.0.149",
                                   "published_utc":  "",
                                   "summary":  "适配 2026-12-22 地图更新：存档槽与上限全部不变（难度维持 60），仅移除过期公告邮件与少量脚本修正；功能与操作方式不变。"
+                              },
+                              {
+                                  "version":  "1.0.150",
+                                  "published_utc":  "",
+                                  "summary":  "适配 2026-12-23 游戏更新：支持新版游戏引擎与平台新安装目录；地图存档槽与全部上限不变，现有读写与批量修改功能保持可用。"
                               }
                           ],
     "release_archive_note":  "历史版本简要已归档到发行页。"
