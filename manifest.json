@@ -2,15 +2,15 @@
     "schema":  2,
     "product":  "anqila-y3-204521",
     "channel":  "stable",
-    "version":  "1.0.150",
+    "version":  "1.0.151",
     "update_protocol":  2,
     "legacy_upgrade_version":  "2.0.0.0",
-    "published_utc":  "2026-12-23T12:39:45.8088884Z",
-    "release_notes":  "适配 2026-12-23 游戏更新：支持新版游戏引擎与平台新安装目录；地图存档槽与全部上限不变，现有读写与批量修改功能保持可用。",
-    "url":  "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.150/AnqilaTool.exe",
-    "size":  15934384,
-    "sha256":  "62E9D1B6D475F591675C6B9CE5E83E857217D7FA55F1DECF51C46F55CB976C95",
-    "core_sha256":  "C8983968ADC6BD0195D4CD3567D3D0D25392A4D55D505C646C48DD2E24E59B35",
+    "published_utc":  "2026-12-24T12:14:53.4376900Z",
+    "release_notes":  "适配 2026-12-24 地图更新：开放难度上限升至 61，新增 5 件传说装备（装备目录 702 条）；其余上限与功能不变。",
+    "url":  "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.151/AnqilaTool.exe",
+    "size":  15934512,
+    "sha256":  "490DED86AE36FFCACD72D977733979D4D8D1AAB84EC01BE18F8BB22FACD9BC17",
+    "core_sha256":  "8491A9108493FE396A722E0FC59381F957D7E7DD417739661B3568F2AFEE0DB6",
     "signer_thumbprint":  "29E0303DD8CD3666627855240AAFA0374C1A046F",
     "auth_endpoints":  [
                            "https://anqila.xyz",
@@ -19,7 +19,7 @@
                            "https://anqila-license.adrianchirs8.workers.dev",
                            "https://uhacgqiogygfsksigeal.supabase.co/functions/v1/anqila-license"
                        ],
-    "github_asset_url":  "https://api.github.com/repos/HUAXIANs/anqila-tool/releases/assets/927962710",
+    "github_asset_url":  "https://api.github.com/repos/HUAXIANs/anqila-tool/releases/assets/934289628",
     "package":  "single-file Authenticode-signed launcher; updater verifies size, SHA-256 and signer; China direct mirror (ghproxy + GitHub)",
     "edge_ips":  [
                      "104.21.84.184",
@@ -32,8 +32,8 @@
                      "104.24.0.1"
                  ],
     "mirrors":  [
-                    "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.150/AnqilaTool.exe",
-                    "https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.150/AnqilaTool.exe",
+                    "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.151/AnqilaTool.exe",
+                    "https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.151/AnqilaTool.exe",
                     "https://anqila.xyz/updates/AnqilaTool.exe"
                 ],
     "manifest_mirrors":  [
@@ -574,6 +574,11 @@
                                   "version":  "1.0.150",
                                   "published_utc":  "",
                                   "summary":  "适配 2026-12-23 游戏更新：支持新版游戏引擎与平台新安装目录；地图存档槽与全部上限不变，现有读写与批量修改功能保持可用。"
+                              },
+                              {
+                                  "version":  "1.0.151",
+                                  "published_utc":  "",
+                                  "summary":  "适配 2026-12-24 地图更新：开放难度上限升至 61，新增 5 件传说装备（装备目录 702 条）；其余上限与功能不变。"
                               }
                           ],
     "release_archive_note":  "历史版本简要已归档到发行页。"
