@@ -2,15 +2,15 @@
     "schema":  2,
     "product":  "anqila-y3-204521",
     "channel":  "stable",
-    "version":  "1.0.153",
+    "version":  "1.0.154",
     "update_protocol":  2,
     "legacy_upgrade_version":  "2.0.0.0",
-    "published_utc":  "2026-12-31T12:18:47.6461867Z",
-    "release_notes":  "适配 2026-12-31 元旦版本：开放难度上限升至 62，新增 10 件装备、神器、称号、奇珍与商城内容；现有操作不变。",
-    "url":  "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.153/AnqilaTool.exe",
-    "size":  15935664,
-    "sha256":  "D6769BE26FE5DEBD0F5324BE6EBD44B72B06C11C712ED7628AECA75E0B34900D",
-    "core_sha256":  "FE4DC6FA611FC94A518FCEB0529F5C67F4CD698354D0B99B18E9F3A824B7E02C",
+    "published_utc":  "2026-12-31T14:15:55.3875805Z",
+    "release_notes":  "适配 2026-12-31 晚间同日修订：平台回退临时邮件、名册与测试逻辑；正式新增内容与全部上限不变。",
+    "url":  "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.154/AnqilaTool.exe",
+    "size":  15936064,
+    "sha256":  "731C5E7606029D4F4663CCB1BF110AB29FC1F1427DB31895572BCB461CB5E2BB",
+    "core_sha256":  "5617F506E188F43C2C11372239955EB9D09C279292DA144AB17F0B170A78CB0B",
     "signer_thumbprint":  "29E0303DD8CD3666627855240AAFA0374C1A046F",
     "auth_endpoints":  [
                            "https://anqila.xyz",
@@ -19,7 +19,7 @@
                            "https://anqila-license.adrianchirs8.workers.dev",
                            "https://uhacgqiogygfsksigeal.supabase.co/functions/v1/anqila-license"
                        ],
-    "github_asset_url":  "https://api.github.com/repos/HUAXIANs/anqila-tool/releases/assets/977889867",
+    "github_asset_url":  "https://api.github.com/repos/HUAXIANs/anqila-tool/releases/assets/978434149",
     "package":  "single-file Authenticode-signed launcher; updater verifies size, SHA-256 and signer; China direct mirror (ghproxy + GitHub)",
     "edge_ips":  [
                      "104.21.84.184",
@@ -32,8 +32,8 @@
                      "104.24.0.1"
                  ],
     "mirrors":  [
-                    "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.153/AnqilaTool.exe",
-                    "https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.153/AnqilaTool.exe",
+                    "https://ghproxy.net/https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.154/AnqilaTool.exe",
+                    "https://github.com/HUAXIANs/anqila-updates/releases/download/v1.0.154/AnqilaTool.exe",
                     "https://anqila.xyz/updates/AnqilaTool.exe"
                 ],
     "manifest_mirrors":  [
@@ -589,6 +589,11 @@
                                   "version":  "1.0.153",
                                   "published_utc":  "",
                                   "summary":  "适配 2026-12-31 元旦版本：开放难度上限升至 62，新增 10 件装备、神器、称号、奇珍与商城内容；现有操作不变。"
+                              },
+                              {
+                                  "version":  "1.0.154",
+                                  "published_utc":  "",
+                                  "summary":  "适配 2026-12-31 晚间同日修订：平台回退临时邮件、名册与测试逻辑；正式新增内容与全部上限不变。"
                               }
                           ],
     "release_archive_note":  "历史版本简要已归档到发行页。"
